@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b3d2e">
+<meta name="description" content="BolKhata: voice-first udhaar book for small shops. Open and speak.">
+<title>BolKhata · बोलखाता</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button class="brand" id="brand" aria-label="Home"><span class="logo">बो</span><span class="shop" id="shopName"></span></button>
+    <div class="langs" id="langs" role="group" aria-label="Language"></div>
+    <button class="iconbtn" id="setBtn" aria-label="Settings"></button>
+  </header>
+  <div class="searchwrap">
+    <label class="search"><span class="sic" id="sIc"></span><input id="q" type="search" autocomplete="off" enterkeyhint="go" aria-label="Search or type"><button id="qGo" class="qgo" aria-label="Go"></button></label>
+    <div id="results" class="results" hidden></div>
+  </div>
+  <main id="view" class="view" tabindex="-1"></main>
+</div>
+<div id="bubble" class="bubble" hidden aria-live="polite"><div class="heard" id="heard"></div><div class="reply" id="reply"></div></div>
+<nav class="dock">
+  <button data-go="home" class="nav"><span class="ni" data-ic="house"></span><span data-t="home"></span></button>
+  <button data-go="customers" class="nav"><span class="ni" data-ic="users"></span><span data-t="customers"></span></button>
+  <div class="micwrap">
+    <button id="mic" class="mic" aria-label="Speak"><span data-ic="mic"></span></button>
+    <div class="miclbl" id="micLbl"></div>
+  </div>
+  <button data-go="calendar" class="nav"><span class="ni" data-ic="calendar-days"></span><span data-t="calendar"></span></button>
+  <button data-go="register" class="nav"><span class="ni" data-ic="user-plus"></span><span data-t="newCust"></span></button>
+</nav>
+<dialog id="sheet" class="sheet"><div id="sheetBody"></div></dialog>
+<div id="toast" class="toast" hidden></div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
