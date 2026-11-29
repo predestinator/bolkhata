@@ -7,7 +7,7 @@ It understands Hindi, Marathi, English and mixes of them. Buttons and text are l
 
 Built for the Scaler × Wispr Flow "India Runs on Voice" hackathon, Round 2 (Livelihoods and small business).
 
-Live: https://predestinator.github.io/bolkhata/ · Code: https://github.com/predestinator/bolkhata · Demo video: YouTube link coming
+Demo video (90 s): https://youtu.be/Vj486OwXN8o · Live app: https://predestinator.github.io/bolkhata/ · Code: https://github.com/predestinator/bolkhata
 
 | Dashboard | Voice entry | Saved, ledger | New customer by voice | Week | Month | Reminder |
 |---|---|---|---|---|---|---|
